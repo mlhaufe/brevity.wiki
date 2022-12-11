@@ -99,3 +99,9 @@ Initial Algebra == Free Algebra == Free Object
 * <https://en.wikipedia.org/wiki/Catamorphism>
 * <https://en.wikipedia.org/wiki/Initial_algebra>
 * <https://en.wikipedia.org/wiki/F-algebra>
+* <https://en.wikipedia.org/wiki/Feature-oriented_programming>
+* <https://en.wikipedia.org/wiki/FOSD_program_cubes#Applications>
+* <https://en.wikipedia.org/wiki/Expression_problem>
+* <http://w3future.com/weblog/stories/2008/06/16/adtinjs.xml>
+* [
+From Object Algebras to Finally Tagless Interpreters](https://oleksandrmanzyuk.wordpress.com/2014/06/18/from-object-algebras-to-finally-tagless-interpreters-2/)
